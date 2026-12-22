@@ -8,14 +8,16 @@
 
     <Label styleClass="victory-trophy" text="🏆" />
 
-    <Label fx:id="victoryLabel" styleClass="victory-title" text="VICTOIRE !" />
+    <Label fx:id="victoryLabel" styleClass="victory-title" text="CONGRATULATION !" />
 
-    <Label fx:id="winnerLabel" styleClass="winner-label" text="JOUEUR 1 A GAGNÉ !" />
+    <Label fx:id="winnerLabel" styleClass="winner-label" text="PLAYER 1 HAS WON !" />
 
-    <Label fx:id="subtitleLabel" styleClass="victory-subtitle" text="Bien joué !" />
+    <Label fx:id="subtitleLabel" styleClass="victory-subtitle" text="GOOD !" />
 
-    <Button onAction="#replay" styleClass="victory-button" text="REJOUER" />
+    <Button onAction="#replay" styleClass="victory-button" text="NEW GAME" />
 
-    <Button onAction="#quitGame" styleClass="victory-button" text="QUITTER" />
+    <Button onAction="#quitGame" styleClass="victory-button" text="EXIT" />
+    
+    <Button onAction="#backToMenu" styleClass="victory-button" text="MENU" />
 
 </VBox>

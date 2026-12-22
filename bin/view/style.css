@@ -83,6 +83,15 @@
     -fx-alignment: center;
 }
 
+#backToMenuButton {
+    -fx-background-color: #00bcd4;
+    -fx-text-fill: #101827;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 25px;
+}
+
 /* New Game Button */
 
 #restartButton {

@@ -1,10 +1,12 @@
 package controller;
 
 import audio.SoundManager;
+import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.stage.Stage;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import java.io.IOException;
@@ -81,5 +83,23 @@ public class VictoryController {
         Stage stage = (Stage) ((javafx.scene.Node) event.getSource()).getScene().getWindow();
 
         stage.close();
+    }
+    
+    @FXML
+    public void backToMenu(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/menu.fxml"));
+
+        Parent root = loader.load();
+
+        Scene scene = new Scene(root, 800, 650);
+
+        scene.getStylesheets().add(getClass().getResource("/view/style.css").toExternalForm());
+
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+
+        stage.setScene(scene);
+        stage.setTitle("Cyber Connect 4");
+        stage.show();
+
     }
 }
